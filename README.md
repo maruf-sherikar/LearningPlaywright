@@ -17,6 +17,7 @@ A personal collection of JavaScript and automation-testing study notes and pract
 - `Class_Object_OOPs/` — classes, constructors, object behavior, and public/private fields.
 - `Async_Await/` and `Promise/` — asynchronous JavaScript examples.
 - `Export_Import/` — JavaScript modules and imports/exports.
+- `TypeScript/` — introductory TypeScript examples and type declarations.
 - `Interview_Questions/` and `IQ_Notes/` — interview exercises, quick notes, and command references.
 
 ## Getting started
@@ -29,9 +30,19 @@ node Chapter_01_Basics/HelloWorld.js
 
 Some exercises may prompt for user input or demonstrate a particular concept; check the file before running it.
 
+TypeScript examples are in `TypeScript/`. Compile and run a `.ts` file with the TypeScript compiler and Node.js:
+
+```sh
+npx tsc TypeScript/1.ts --target es2022 --module commonjs --outDir dist
+node dist/1.js
+```
+
+The repository-level `tsconfig.json` provides the shared TypeScript compiler settings. Use `npx tsc --noEmit` to type-check the configured project without generating JavaScript output.
+
 ## Tools
 
 - JavaScript and Node.js
+- TypeScript
 - Visual Studio Code
 - Git and GitHub
 
